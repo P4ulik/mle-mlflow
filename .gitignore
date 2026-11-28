@@ -158,6 +158,7 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+HEAD
 
 # ключи
 .env
@@ -171,3 +172,4 @@ mydb.sqlite
 mlflow_experiments_store/
 mlflow_experiments_store_sqlite/
 mlruns/
+b6b0c90fb4742269e4ac6530ec6facad8a132098
