@@ -173,3 +173,9 @@ mlflow_experiments_store/
 mlflow_experiments_store_sqlite/
 mlruns/
 b6b0c90fb4742269e4ac6530ec6facad8a132098
+
+.env
+.venv/
+mlruns/
+__pycache__/
+data/
